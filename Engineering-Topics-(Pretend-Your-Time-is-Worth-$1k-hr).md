@@ -46,3 +46,5 @@ For posterity, here's the **actual quote** from the **actual William B. Irvine**
 >William B Irvine, [Stoic Essay #9: The Search for Anti-Mentors](https://www.williambirvine.com/stoic-essay-09)
 
 When you apply the "pursuit of happiness by satisfying our desire for money" to the previous quote, it's not entirely hard to see why altering the original quote is an operational necessity for Anthony Moore. The fact that he, a professional writer, repeats it across every article he writes without checking the source material is intellectually disingenuous... at best.
+
+_(Original, less edited, version available upon request)_
