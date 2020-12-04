@@ -1,0 +1,1 @@
+Original, unedited version available by request.
