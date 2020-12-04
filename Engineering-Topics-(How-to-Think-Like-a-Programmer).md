@@ -23,23 +23,22 @@ You need to be able to define the problem before trying to solving it. It may he
 In our example we're going to sell apples. More accurately, we're going to sell apples from an orchard by driving them to a farmer's market. This is definitely not the usual programming example which involves shifting letters around or bending math to our will. How would we define our apple problem? 
 
 ```
-We can make money selling apples. However, we're starting completely from scratch and need a solid plan for selling apples at a farmer's market.
+We can make money selling apples. 
+However, we're starting completely from scratch and need a solid plan for selling apples at a farmer's market.
 ```
 
 ## 2. Plan
 
 Write down as many steps and you think will be necessary to solve the problem. It might be helpful to think of step as "If I'm given X, what do I need to output Y" or "If I need Y, what do I need to do to X to get there?" In programming this can effectively accomplished with comments. 
 
-I've written entire programs from nothing but my initial comments. The added bonus to comments is that they help you stay on task and remember the original intention of a certain step. For example, we need to sell apples from an orchard at a farmer's market. 
+I've written entire programs from nothing but my initial comments. The added bonus to comments (they start with // in JavaScript) is that they help you stay on task and remember the original intention of a certain step. For example, we need to sell apples from an orchard at a farmer's market. 
 
-```
-Problem: Figure out how to sell apples from the orchard at the farmer's market.
-// Where are the apples? (We'll need an orchard)
-// Fine enough, but how do they get picked? (We'll need some equipment)
-// Okay, but what about storage? (Probably baskets and crates... maybe the same place we get picking equipment?)
-// I'm not carrying a crate on my back for miles. What about transportation? (We'll need a truck)
-// So we'll have a truck full of apples. How to we get a booth at the market to sell them? (We'll need a market)
-```
+**Problem: Figure out how to sell apples from the orchard at the farmer's market.**
+ - // Where are the apples? (We'll need an orchard)
+ - // Fine enough, but how do they get picked? (We'll need some equipment)
+ - // Okay, but what about storage? (Probably baskets and crates... maybe the same place we get picking equipment?)
+ - // I'm not carrying a crate on my back for miles. What about transportation? (We'll need a truck)
+ - // So we'll have a truck full of apples. How to we get a booth at the market to sell them? (We'll need a market)
 
 **Clearly** we need a lot more steps, but we've got the basics down. That should be good enough to move on to...
 
@@ -68,7 +67,7 @@ This kind of sub-division should give you sub-problems you may or may not alread
 4. Transfer crates of apples to market with truck.
    - // Where is the market, exactly?
    - // Oh, wait... did we get a stall at the market?
-     - // Okay, this whole "Market" thing is obviously it's own big sub-problem.
+     - // Okay, **this whole "Market" thing is obviously it's own big sub-problem.**
 5. Transfer apples (_assuming we have them_) from truck (_assuming we have one_) to the market stall (_assuming we have one_) using baskets (_assuming we have them_).
    - // Finally something simple! This is about as small as we can make this step, and we already know the answer.
 6. You know what? The baskets are actually a nice, easy way to display our apples.
