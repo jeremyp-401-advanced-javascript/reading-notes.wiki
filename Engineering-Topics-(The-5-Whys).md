@@ -1,5 +1,5 @@
 # The 5 Whys (Getting to the Root of a Problem Quickly) - Notes
-*By Keith Jackson - May 18, 2015* - [Link](https://www.mindtools.com/pages/article/newTMC_5W.htm)
+*Original Article by Keith Jackson - May 18, 2015* - [Link](https://www.mindtools.com/pages/article/newTMC_5W.htm)
 
 The [5 Whys](https://en.wikipedia.org/wiki/Five_whys) technique is a simple, powerful tool to reveal the underlying causes of simple or moderately complex problems. It was developed in the 1930s by Sakichi Toyoda, the founder of Toyota Industries. Sakichi was also known as the father of the Japanese industrial revolution and one of Japan's greatest inventors.
 
