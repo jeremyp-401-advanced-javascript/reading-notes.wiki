@@ -1,5 +1,5 @@
 # How to Solve Programming Problems - Notes
-*By John Sonmez - January 8, 2011* - [Link](https://simpleprogrammer.com/solving-problems-breaking-it-down/)
+*Original Article by John Sonmez - January 8, 2011* - [Link](https://simpleprogrammer.com/solving-problems-breaking-it-down/)
 
 When given a coding problem (especially in an interview) resist the urge to start programming right away. 
 
