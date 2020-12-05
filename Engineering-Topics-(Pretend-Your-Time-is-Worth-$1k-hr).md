@@ -1,5 +1,5 @@
 # Pretend Your Time is Worth $1,000/Hour and You’ll Become 100x More Productive - Notes
-*By Anthony Moore - January 17, 2019* - [Link](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+*Original Article by Anthony Moore - January 17, 2019* - [Link](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
 
 ## From the [Office](https://techcrunch.com/2014/07/27/the-vp-of-devils-advocacy/) of [The 10th Man](https://www.thestar.com/news/insight/2017/05/21/how-israeli-intelligence-failures-led-to-a-devils-advocate-role.html)
 *(Ed: While I find this article to be a worthwhile thought exercise, I find the author's general tone to be as patronizing as a [Matthew Lesko](https://www.youtube.com/watch?v=QkzRZxKw6GY) or [Tom Vu](https://www.youtube.com/watch?v=kzsSpDyBc_4&t=212s) 'Get Rich Quick' infomercial. The author, mercifully unlike Lesko, presents his pitch with a wider array of punctuation and far less screaming. However, I'm not sure the best way to reach people is to describe the reader and their fellow humans as "lazy and undisciplined" living wasted lives "doing thankless work for ungrateful takers".* 
