@@ -1,10 +1,10 @@
 # Pretend Your Time is Worth $1,000/Hour and You’ll Become 100x More Productive - Notes
-*Original Article by Anthony Moore - January 17, 2019* - [Link](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
+*Original ~Advertisement~ Article by Anthony Moore - January 17, 2019* - [Link](https://medium.com/swlh/pretend-your-time-is-worth-1-000-hour-and-youll-become-100x-more-productive-f04628bb3e6d)
 
 ## From the [Office](https://techcrunch.com/2014/07/27/the-vp-of-devils-advocacy/) of [The 10th Man](https://www.thestar.com/news/insight/2017/05/21/how-israeli-intelligence-failures-led-to-a-devils-advocate-role.html)
 *(Ed: While I find this article to be a worthwhile thought exercise, I find the author's general tone to be as patronizing as a [Matthew Lesko](https://www.youtube.com/watch?v=QkzRZxKw6GY) or [Tom Vu](https://www.youtube.com/watch?v=kzsSpDyBc_4&t=212s) 'Get Rich Quick' infomercial. The author, mercifully unlike Lesko, presents his pitch with a wider array of punctuation and far less screaming. However, I'm not sure the best way to reach people is to describe the reader and their fellow humans as "lazy and undisciplined" living wasted lives "doing thankless work for ungrateful takers".* 
 
-*Again, while I appreciate its intention, it's very hard for me to morally compromise and use my voice (in whatever capacity) to parrot a message I see as being so incredibly demeaning to a world full of people trying their absolute best to merely make it to another sunrise. To misquote MLK ([without misrepresenting him](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign)), I look to a day when people will not be judged by the commas on their paycheck, but by the content of their character.* 
+*Again, while I appreciate its intention, it's very hard for me to morally compromise and use my voice (in whatever capacity) to parrot a message I see as being so incredibly demeaning to a world full of people trying their absolute best to merely make it to another sunrise. To misquote Martin Luther King Jr. ([without misrepresenting him](https://en.wikipedia.org/wiki/Poor_People%27s_Campaign), more on that later), "I look to a day when people will not be judged by the commas on their paycheck, but by the content of their character."* 
 
 *Regardless, I'd like to believe the author (at the very least) had the intention to have the best of intentions, so I'll do my level best to summarize it in an unbiased way.)*
 
@@ -35,7 +35,7 @@ He closes the article by promising the ability to become merely 10x more effecti
 
 ## Ummm... Can We Talk About that William B. Irvine Quote?
 
-The author completely misquotes William B. Irvine, _"People are unhappy in large part because they are confused about what is valuable."_ Interestingly, it seems he pulled the statement not from the actual author, but [from the book notes of Alex J Hughes](https://www.alexjhughes.com/books/2017/5/8/a-guide-to-the-good-life-william-b-irvine). In fact, the only place I can find the supposed quote being used by the author is from other Anthony Moore articles, his apparent acolytes and websites hustling get-rich-quick schemes that sell the secrets to "grow wealth and gain freedom". (Which only seems to make my Lesko and Vu comparison more apt.)
+The author completely misquotes William B. Irvine, _"People are unhappy in large part because they are confused about what is valuable."_ Interestingly, it seems he pulled the statement not from the actual author, but [from the book notes of Alex J Hughes](https://www.alexjhughes.com/books/2017/5/8/a-guide-to-the-good-life-william-b-irvine). In fact, the only place I can find the supposed quote being used by the author is from other Anthony Moore articles, his apparent acolytes and websites hustling get-rich-quick schemes that sell the secrets to "grow wealth and gain freedom". (Which only seems to make my Lesko and Vu comparison more apt.) 
 
 For posterity, here's the **actual quote** from the **actual William B. Irvine** and it's **actually**, as far as I can tell, **the complete opposite of how Anthony Moore has sold it**:
 
@@ -45,6 +45,11 @@ For posterity, here's the **actual quote** from the **actual William B. Irvine**
 >
 >William B Irvine, [Stoic Essay #9: The Search for Anti-Mentors](https://www.williambirvine.com/stoic-essay-09)
 
-When you apply the "pursuit of happiness by satisfying our desire for money" to the previous quote, it's not entirely hard to see why altering the original quote is an operational necessity for Anthony Moore. The fact that he, a professional writer, repeats it across every article he writes without checking the source material is intellectually disingenuous... at best.
+The elite espouse (and have for many centuries) their bent version of stoicism because, they reason, their lot in life was ultimately to be rich. Fate chose Jobs and Buffett to be rich. That is merely the role handed to them by fate; exactly the same as a homeless heroin addict has been handed theirs. Stoics, as it may surprise the modern-day Silicon Valley huckster, didn't believe in any form of self-determination. The **only** thing the rich or poor could do is choose how they _view_ and _react_ to their situation. This would ultimately make any pretense one may have about their own value or lot in life (and any attempt to change it) an exercise in futility.
+
+>Cease to hope, and you will cease to fear.  
+>Hecaton of Rhodes - Stoic philosopher
+
+When you apply the "pursuit of happiness by satisfying our desire for money" to the previous quote, it's not entirely hard to see why altering the original quote is an [operational necessity](https://www.thefreedictionary.com/operational+necessity) for Anthony Moore. The fact that he, a professional writer, repeats it across every article he writes without checking the source material is intellectually disingenuous... at best.  
 
 _(Original, less edited, version available upon request)_
