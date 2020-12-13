@@ -4,7 +4,7 @@ I used an example in class comparing linked lists to a room with a mail slot on 
 
 ## throw new Error('Like any good rule...');
 
-There are, however, only a few exceptions:
+There are, however, a few exceptions:
 
 * The first room is called the 'head' office and only has one slot, addressed to one place to send stuff to: the 'next' mail-room.
 * The last one whose 'next' mail slot's output is always null. _(So, an outbox directly attached to an incinerator? Sounds like Comcast's complaint department.)_ Having a 'next' mail-slot that looks out at 'null' is the only way you know you're at the end of the chain. That should be comforting. Nobody else but the 'head' office actually knows where they're located.
