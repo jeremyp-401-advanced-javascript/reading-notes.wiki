@@ -9,3 +9,6 @@ This is a place where I take articles I've read and try to summarize or, in some
  - [The 5 Whys](https://github.com/pixeljava/reading-notes/wiki/Engineering-Topics-(The-5-Whys))
  - [Pretend Your Time is Worth $1k/hr](https://github.com/pixeljava/reading-notes/wiki/Engineering-Topics-(Pretend-Your-Time-is-Worth-$1k-hr))
 
+## Data Structures and Algorithms
+ - [Linked Lists a.k.a. Going Postal](https://github.com/jeremyp-401-advanced-javascript/reading-notes/wiki/Linked-Lists-(a.k.a-'Going-Postal'))
+
