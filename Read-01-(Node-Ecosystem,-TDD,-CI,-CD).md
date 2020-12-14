@@ -42,9 +42,6 @@ let expectedFood = 'Banana, da terra, crua'; // Você fala português, certo?
 
 async function promiseBanana(expectedFood) {
   let res = await superagent('GET', 'https://taco-food-api.herokuapp.com/api/v1/food/175');
-  if (!res.ok) {
-    throw new Error(`Error Occured. Status: ${res.status}`);
-  }
   (expectedFood === res.body[0].description)
   ? console.log('Banana Tempo!', res.body) // It worked... Party time.
   : console.log('Desculpe amigo... Sem fatos de banana aqui! :( '); // This is not the banana you're looking for.
@@ -54,11 +51,13 @@ promiseBanana(expectedFood);
 ```
 
 **Explain promises as though you were mentoring a Code 301 level student:**
+
 Promises are JavaScript objects that link two things:
-1. Code that may take some unknown amount of time to get information  
+1. Code that may take some unknown amount of time to get information
 2. Code that needs that information to continue
 
-**Are all callback functions considered to be Asynchronous? Why or Why Not?**  
+**Are all callback functions considered to be Asynchronous? Why or Why Not?**
+
 No. Functions need to be told to be run async or they will be run synchronously. Usually things that rely on unreliable timing (getting data, reading a file, etc.) and would keep your program from running should be be run asynchronously. 
 
 ## Sources:
