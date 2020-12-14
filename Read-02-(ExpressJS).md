@@ -19,7 +19,7 @@ On the other hand: PATCH should only include the information about the object th
 
 >_I'm just going to assume that first part is a typo and we're not expected to know the finer points of API DLs at this point._
 
-There are truly just too many to list. I could boil it down to just the most used ones, but that's not what the question called for. Instead I'll list the high level info and leave a link for more information. (Courtesy of [restfulapi.net](restfulapi.net)<sup>2</sup>):
+There are truly just too many to list. I could boil it down to just the most used ones, but that's not what the question called for. Instead I'll list the high level info and leave a link for more information. (Courtesy of [restfulapi.net](restfulapi.net)<sup>1</sup>):
 
 - 1xx: Informational – Communicates transfer protocol-level information.
 - 2xx: Success – Indicates that the client’s request was accepted successfully.
@@ -37,8 +37,8 @@ SOAP relies on XML and tends to be fairly difficult to implement due to the fact
 Web Server - A piece of software that provides access to files on request, generally across the internet.  
 Express - A lightweight JavaScript based web-server.  
 Routing - The various paths defined to access resources on a web server.  
-WRRC - Honestly... this could be anything. I'd like to think it's the "Welsh Railways Research Circle" until told otherwise.  
+WRRC - Web Request / Response Cycle
 
 ## Sources:
-[1]: <https://www.w3schools.com/jsref/jsref_map.asp> "JavaScript Array map() Method"
-[2]: <https://restfulapi.net/http-status-codes/> "HTTP Status Codes"
+
+1: [https://restfulapi.net/http-status-codes/](https://restfulapi.net/http-status-codes/) "HTTP Status Codes"
