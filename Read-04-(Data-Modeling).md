@@ -1,4 +1,6 @@
-Review, Research, and Discussion
+# Read 04 - Data Modeling
+
+## Review, Research, and Discussion
 
 In your reading notes page for this class, provide answers to the following prompts. Cite any external sources
 
