@@ -34,10 +34,10 @@ There are truly just too many to list. I could boil it down to just the most use
 SOAP relies on XML and tends to be fairly difficult to implement due to the fact that it is highly intolerant of errors. However it does have built in error handling, something that REST doesn't come with out of the box. REST uses methods that users and browsers are already familiar with by accessing URLs with different kinds of requests (GET, PUT, POST, DELETE, etc.)
 
 ### Document the following Vocabulary Terms
-Web Server - A piece of software that provides access to files on request, generally across the internet.  
-Express - A lightweight JavaScript based web-server.  
-Routing - The various paths defined to access resources on a web server.  
-WRRC - Web Request / Response Cycle
+- Web Server - A piece of software that provides access to files on request, generally across the internet.  
+- Express - A lightweight JavaScript based web-server.  
+- Routing - The various paths defined to access resources on a web server.  
+- WRRC - Web Request / Response Cycle
 
 ## Sources:
 
