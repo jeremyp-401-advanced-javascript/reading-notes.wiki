@@ -27,13 +27,31 @@ let expectedFood = 'Banana, da terra, crua'; // Você fala português, certo?
 let promiseBanana = superagent('GET', 'https://taco-food-api.herokuapp.com/api/v1/food/175')
   .then(function onResult(res) {
     (expectedFood === res.body[0].description)
-    ? console.log('Banana Tempo!', res.body) 
-    : console.log('Desculpe amigo... Sem fatos de banana aqui! :( ');
+    ? console.log('Banana Tempo!', res.body) // It worked... Party time.
+    : console.log('Desculpe amigo... Sem fatos de banana aqui! :( '); // This is not the banana you're looking for.
   });
 ```
 
 > **Again with async / await syntax**  
-Honestly, I played with the code I wrote above and I don't know why it isn't working. Not a single bit. I did for a fleeting moment during [this coding lab](https://repl.it/@jeremycf/AsyncAwait#index.js) so there's that...
+```js
+'use strict';
+
+const superagent = require('superagent');
+
+let expectedFood = 'Banana, da terra, crua'; // Você fala português, certo?
+
+async function promiseBanana(expectedFood) {
+  let res = await superagent('GET', 'https://taco-food-api.herokuapp.com/api/v1/food/175');
+  if (!res.ok) {
+    throw new Error(`Error Occured. Status: ${res.status}`);
+  }
+  (expectedFood === res.body[0].description)
+  ? console.log('Banana Tempo!', res.body) // It worked... Party time.
+  : console.log('Desculpe amigo... Sem fatos de banana aqui! :( '); // This is not the banana you're looking for.
+};
+
+promiseBanana(expectedFood);
+```
 
 **Explain promises as though you were mentoring a Code 301 level student:**
 Promises are JavaScript objects that link two things:
@@ -41,7 +59,7 @@ Promises are JavaScript objects that link two things:
 2. Code that needs that information to continue
 
 **Are all callback functions considered to be Asynchronous? Why or Why Not?**  
-No. Functions need to be told to be run async or they will be run synchronously. Usually things that rely on unreliable timing (getting data, reading a file, etc.) and would keep your program from running would need to be run asynchronously. 
+No. Functions need to be told to be run async or they will be run synchronously. Usually things that rely on unreliable timing (getting data, reading a file, etc.) and would keep your program from running should be be run asynchronously. 
 
 ## Sources:
 1: "JavaScript Array map() Method". [W3Schools.com](https://www.w3schools.com/jsref/jsref_map.asp). Retrieved 12 Dec 2020.  
